@@ -17,12 +17,12 @@ gravity_factors = {
 
 col1, col2 = st.columns(2)
 with col1:
-    weight_on_mercury = st.number_input("Seu peso em Mercúrio 🟤", value=weight_on_earth*gravity_factors["Mercury"], disabled=True)
-    weight_on_venus = st.number_input("Seu peso em Vênus 🟠", value=weight_on_earth*gravity_factors["Venus"], disabled=True)
-    weight_on_mars = st.number_input("Seu peso em Marte 🔴", value=weight_on_earth*gravity_factors["Mars"], disabled=True)
-    weight_on_jupiter = st.number_input("Seu peso em Júpiter 🟠💨", value=weight_on_earth*gravity_factors["Jupiter"], disabled=True)
+    weight_on_mercury = st.number_input("Seu peso em Mercúrio 🟤", value=weight_on_earth*gravity_factors["Mercury"])
+    weight_on_venus = st.number_input("Seu peso em Vênus 🟠", value=weight_on_earth*gravity_factors["Venus"])
+    weight_on_mars = st.number_input("Seu peso em Marte 🔴", value=weight_on_earth*gravity_factors["Mars"])
+    weight_on_jupiter = st.number_input("Seu peso em Júpiter 🟠💨", value=weight_on_earth*gravity_factors["Jupiter"])
 
 with col2:
-    weight_on_saturn = st.number_input("Seu peso em Saturno 🪐", value=weight_on_earth*gravity_factors["Saturn"], disabled=True)
-    weight_on_uranus = st.number_input("Seu peso em Urano 🔵", value=weight_on_earth*gravity_factors["Uranus"], disabled=True)
-    weight_on_neptune = st.number_input("Seu peso em Netuno 🔵🌊", value=weight_on_earth*gravity_factors["Neptune"], disabled=True)
+    weight_on_saturn = st.number_input("Seu peso em Saturno 🪐", value=weight_on_earth*gravity_factors["Saturn"])
+    weight_on_uranus = st.number_input("Seu peso em Urano 🔵", value=weight_on_earth*gravity_factors["Uranus"])
+    weight_on_neptune = st.number_input("Seu peso em Netuno 🔵🌊", value=weight_on_earth*gravity_factors["Neptune"])
